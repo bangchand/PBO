@@ -1,12 +1,17 @@
 public class Customer {
     private String firstName;
     private String lastName;
-    private Bank bank;
+    private Account account;
 
-    public Customer(String firstName, String lastName, Bank bank) {
+    public Customer(String firstName, String lastName) {
         this.firstName = firstName;
         this.lastName = lastName;
-        this.bank = bank;
+    }
+
+    public Customer(String firstName, String lastName, Account account) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.account = account;
     }
 
     public String getFirstName() {
@@ -25,11 +30,11 @@ public class Customer {
         this.lastName = lastName;
     }
 
-    public Bank getAccount() {
-        return this.bank;
+    public Account getAccount() {
+        return this.account;
     }
 
-    public void setAccount(Bank bank) {
-        this.bank = bank;
+    public void setAccount(Account account) {
+        this.account = account;
     }
 }
