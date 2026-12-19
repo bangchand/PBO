@@ -1,0 +1,11 @@
+# Compiled Java bytecode & build output
+*.class
+**/out/
+**/bin/
+
+# IDE / OS temporary files
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+    "java.search.scope": "all",
+    "java.project.referencedLibraries": [
+        "lib/*.jar",
+        "task6/lib/*.jar"
+    ]
+}
